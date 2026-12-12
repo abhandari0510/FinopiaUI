@@ -126,7 +126,7 @@ export function HomePage() {
         <div className="new-book-hero container">
           <Reveal className="new-book-art-reveal">
             <div className="new-book-art" onPointerMove={tiltBookCover} onPointerLeave={resetBookCover}>
-              <Image src="/media/paishachya-palikade-book-cover.png" alt="पैशाच्या पलीकडे book cover" fill sizes="(max-width: 780px) 68vw, 330px" priority />
+              <Image src="/media/paishachya-palikade-book-cover.png" alt="पैशाच्या पलीकडे book cover" fill sizes="(max-width: 780px) 68vw, 330px" />
             </div>
           </Reveal>
           <Reveal className="new-book-copy" delay={.12}>

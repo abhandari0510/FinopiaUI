@@ -32,8 +32,8 @@ export function Header() {
           <button className="menu-button" onClick={() => setOpen(!open)} aria-expanded={open} aria-label={locale === "mr" ? "मुख्य मेनू उघडा" : "Open navigation"} data-faro-user-action-name={open ? "header.mobile-menu.close" : "header.mobile-menu.open"}>{open ? <X /> : <Menu />}</button>
         </div>
       </div>
-      <AnimatePresence>
-        {open && <motion.nav className="mobile-nav" initial={{ opacity: 0, height: 0 }} animate={{ opacity: 1, height: "auto" }} exit={{ opacity: 0, height: 0 }}>
+      <AnimatePresence initial={false}>
+        {open && <motion.nav id="mobile-navigation" className="mobile-nav" aria-label="Mobile navigation" initial={{ opacity: 0, maxHeight: 0 }} animate={{ opacity: 1, maxHeight: 520 }} exit={{ opacity: 0, maxHeight: 0 }} transition={{ duration: .22, ease: "easeOut" }}>
           {navItems.map(([label, labelMr, href]) => <Link key={href} href={href} onClick={() => setOpen(false)} data-faro-user-action-name={`header.mobile-nav.${label.toLowerCase().replaceAll(" ", "-")}`}>{locale === "mr" ? labelMr : label}</Link>)}
         </motion.nav>}
       </AnimatePresence>

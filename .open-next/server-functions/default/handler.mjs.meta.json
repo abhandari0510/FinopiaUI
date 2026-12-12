@@ -95,7 +95,7 @@
       "format": "cjs"
     },
     ".open-next/server-functions/default/node_modules/react/index.js": {
-      "bytes": 178,
+      "bytes": 186,
       "imports": [
         {
           "path": ".open-next/server-functions/default/node_modules/react/cjs/react.production.js",
@@ -391,7 +391,7 @@
       "format": "cjs"
     },
     ".open-next/server-functions/default/node_modules/next/dist/lib/find-pages-dir.js": {
-      "bytes": 1531,
+      "bytes": 1532,
       "imports": [
         {
           "path": "fs",
@@ -2223,7 +2223,7 @@
       "format": "cjs"
     },
     ".open-next/server-functions/default/node_modules/next/dist/server/send-response.js": {
-      "bytes": 3065,
+      "bytes": 3514,
       "imports": [
         {
           "path": ".open-next/server-functions/default/node_modules/next/dist/server/base-http/helpers.js",
@@ -2746,7 +2746,7 @@
       "format": "cjs"
     },
     ".open-next/server-functions/default/node_modules/next/dist/server/web/adapter.js": {
-      "bytes": 18661,
+      "bytes": 18869,
       "imports": [
         {
           "path": ".open-next/server-functions/default/node_modules/next/dist/server/web/error.js",
@@ -3252,17 +3252,17 @@
       "format": "cjs"
     },
     ".open-next/server-functions/default/.next/server/app/sitemap.xml/route_client-reference-manifest.js": {
-      "bytes": 10292,
+      "bytes": 10533,
       "imports": [],
       "format": "cjs"
     },
     ".open-next/server-functions/default/.next/server/app/robots.txt/route_client-reference-manifest.js": {
-      "bytes": 10290,
+      "bytes": 10531,
       "imports": [],
       "format": "cjs"
     },
     ".open-next/server-functions/default/node_modules/next/dist/server/load-manifest.external.js": {
-      "bytes": 132974,
+      "bytes": 136836,
       "imports": [
         {
           "path": "path",
@@ -3287,12 +3287,12 @@
         {
           "path": ".open-next/server-functions/default/.next/server/app/sitemap.xml/route_client-reference-manifest.js",
           "kind": "require-call",
-          "original": "/home/akash-bhandari/app/FinopiaUI/.open-next/server-functions/default/.next/server/app/sitemap.xml/route_client-reference-manifest.js"
+          "original": "C:\\Users\\aakas\\Desktop\\FinopiaUI\\.open-next\\server-functions\\default\\.next\\server\\app\\sitemap.xml\\route_client-reference-manifest.js"
         },
         {
           "path": ".open-next/server-functions/default/.next/server/app/robots.txt/route_client-reference-manifest.js",
           "kind": "require-call",
-          "original": "/home/akash-bhandari/app/FinopiaUI/.open-next/server-functions/default/.next/server/app/robots.txt/route_client-reference-manifest.js"
+          "original": "C:\\Users\\aakas\\Desktop\\FinopiaUI\\.open-next\\server-functions\\default\\.next\\server\\app\\robots.txt\\route_client-reference-manifest.js"
         }
       ],
       "format": "cjs"
@@ -3571,7 +3571,7 @@
       "format": "cjs"
     },
     ".open-next/server-functions/default/node_modules/next/dist/compiled/next-server/app-page.runtime.prod.js": {
-      "bytes": 528434,
+      "bytes": 528428,
       "imports": [
         {
           "path": "url",
@@ -3696,17 +3696,17 @@
         {
           "path": ".open-next/server-functions/default/composable-cache.cjs",
           "kind": "require-call",
-          "original": "/home/akash-bhandari/app/FinopiaUI/.open-next/server-functions/default/composable-cache.cjs"
+          "original": "C:/Users/aakas/Desktop/FinopiaUI/.open-next/server-functions/default/composable-cache.cjs"
         },
         {
           "path": ".open-next/server-functions/default/composable-cache.cjs",
           "kind": "require-call",
-          "original": "/home/akash-bhandari/app/FinopiaUI/.open-next/server-functions/default/composable-cache.cjs"
+          "original": "C:/Users/aakas/Desktop/FinopiaUI/.open-next/server-functions/default/composable-cache.cjs"
         },
         {
           "path": ".open-next/server-functions/default/cache.cjs",
           "kind": "require-call",
-          "original": "/home/akash-bhandari/app/FinopiaUI/.open-next/server-functions/default/cache.cjs"
+          "original": "C:/Users/aakas/Desktop/FinopiaUI/.open-next/server-functions/default/cache.cjs"
         }
       ],
       "format": "cjs"
@@ -3885,9 +3885,15 @@
       ],
       "format": "cjs"
     },
-    ".open-next/server-functions/default/.next/server/chunks/272.js": {
-      "bytes": 56339,
-      "imports": [],
+    ".open-next/server-functions/default/.next/server/chunks/149.js": {
+      "bytes": 520440,
+      "imports": [
+        {
+          "path": "@emotion/is-prop-valid",
+          "kind": "require-call",
+          "external": true
+        }
+      ],
       "format": "cjs"
     },
     ".open-next/server-functions/default/.next/server/chunks/37.js": {
@@ -3895,13 +3901,13 @@
       "imports": [],
       "format": "cjs"
     },
-    ".open-next/server-functions/default/.next/server/chunks/445.js": {
-      "bytes": 113858,
+    ".open-next/server-functions/default/.next/server/chunks/428.js": {
+      "bytes": 58549,
       "imports": [],
       "format": "cjs"
     },
-    ".open-next/server-functions/default/.next/server/chunks/45.js": {
-      "bytes": 25721,
+    ".open-next/server-functions/default/.next/server/chunks/445.js": {
+      "bytes": 113858,
       "imports": [],
       "format": "cjs"
     },
@@ -3922,7 +3928,12 @@
       "format": "cjs"
     },
     ".open-next/server-functions/default/.next/server/chunks/692.js": {
-      "bytes": 31311,
+      "bytes": 31387,
+      "imports": [],
+      "format": "cjs"
+    },
+    ".open-next/server-functions/default/.next/server/chunks/83.js": {
+      "bytes": 25790,
       "imports": [],
       "format": "cjs"
     },
@@ -3941,24 +3952,13 @@
       "imports": [],
       "format": "cjs"
     },
-    ".open-next/server-functions/default/.next/server/chunks/975.js": {
-      "bytes": 520364,
-      "imports": [
-        {
-          "path": "@emotion/is-prop-valid",
-          "kind": "require-call",
-          "external": true
-        }
-      ],
-      "format": "cjs"
-    },
     ".open-next/server-functions/default/.next/server/webpack-runtime.js": {
       "bytes": 2169,
       "imports": [
         {
-          "path": ".open-next/server-functions/default/.next/server/chunks/272.js",
+          "path": ".open-next/server-functions/default/.next/server/chunks/149.js",
           "kind": "require-call",
-          "original": "./chunks/272.js"
+          "original": "./chunks/149.js"
         },
         {
           "path": ".open-next/server-functions/default/.next/server/chunks/37.js",
@@ -3966,14 +3966,14 @@
           "original": "./chunks/37.js"
         },
         {
+          "path": ".open-next/server-functions/default/.next/server/chunks/428.js",
+          "kind": "require-call",
+          "original": "./chunks/428.js"
+        },
+        {
           "path": ".open-next/server-functions/default/.next/server/chunks/445.js",
           "kind": "require-call",
           "original": "./chunks/445.js"
-        },
-        {
-          "path": ".open-next/server-functions/default/.next/server/chunks/45.js",
-          "kind": "require-call",
-          "original": "./chunks/45.js"
         },
         {
           "path": ".open-next/server-functions/default/.next/server/chunks/467.js",
@@ -3991,6 +3991,11 @@
           "original": "./chunks/692.js"
         },
         {
+          "path": ".open-next/server-functions/default/.next/server/chunks/83.js",
+          "kind": "require-call",
+          "original": "./chunks/83.js"
+        },
+        {
           "path": ".open-next/server-functions/default/.next/server/chunks/840.js",
           "kind": "require-call",
           "original": "./chunks/840.js"
@@ -4004,17 +4009,12 @@
           "path": ".open-next/server-functions/default/.next/server/chunks/972.js",
           "kind": "require-call",
           "original": "./chunks/972.js"
-        },
-        {
-          "path": ".open-next/server-functions/default/.next/server/chunks/975.js",
-          "kind": "require-call",
-          "original": "./chunks/975.js"
         }
       ],
       "format": "cjs"
     },
     ".open-next/server-functions/default/.next/server/app/financial-literacy/page.js": {
-      "bytes": 16151,
+      "bytes": 16165,
       "imports": [
         {
           "path": ".open-next/server-functions/default/node_modules/next/dist/shared/lib/router/utils/app-paths.js",
@@ -4100,7 +4100,7 @@
       "format": "cjs"
     },
     ".open-next/server-functions/default/node_modules/next/dist/compiled/next-server/app-route.runtime.prod.js": {
-      "bytes": 167716,
+      "bytes": 167710,
       "imports": [
         {
           "path": "url",
@@ -4190,17 +4190,17 @@
         {
           "path": ".open-next/server-functions/default/composable-cache.cjs",
           "kind": "require-call",
-          "original": "/home/akash-bhandari/app/FinopiaUI/.open-next/server-functions/default/composable-cache.cjs"
+          "original": "C:/Users/aakas/Desktop/FinopiaUI/.open-next/server-functions/default/composable-cache.cjs"
         },
         {
           "path": ".open-next/server-functions/default/composable-cache.cjs",
           "kind": "require-call",
-          "original": "/home/akash-bhandari/app/FinopiaUI/.open-next/server-functions/default/composable-cache.cjs"
+          "original": "C:/Users/aakas/Desktop/FinopiaUI/.open-next/server-functions/default/composable-cache.cjs"
         },
         {
           "path": ".open-next/server-functions/default/cache.cjs",
           "kind": "require-call",
-          "original": "/home/akash-bhandari/app/FinopiaUI/.open-next/server-functions/default/cache.cjs"
+          "original": "C:/Users/aakas/Desktop/FinopiaUI/.open-next/server-functions/default/cache.cjs"
         },
         {
           "path": ".open-next/server-functions/default/node_modules/next/dist/server/app-render/after-task-async-storage.external.js",
@@ -4221,7 +4221,7 @@
       "format": "cjs"
     },
     ".open-next/server-functions/default/.next/server/app/sitemap.xml/route.js": {
-      "bytes": 11903,
+      "bytes": 11907,
       "imports": [
         {
           "path": ".open-next/server-functions/default/node_modules/next/dist/shared/lib/router/utils/app-paths.js",
@@ -4282,7 +4282,7 @@
       "format": "cjs"
     },
     ".open-next/server-functions/default/.next/server/app/blogs/[slug]/page.js": {
-      "bytes": 24627,
+      "bytes": 24648,
       "imports": [
         {
           "path": ".open-next/server-functions/default/node_modules/next/dist/shared/lib/router/utils/app-paths.js",
@@ -4368,7 +4368,7 @@
       "format": "cjs"
     },
     ".open-next/server-functions/default/.next/server/app/testimonials/page.js": {
-      "bytes": 15939,
+      "bytes": 15953,
       "imports": [
         {
           "path": ".open-next/server-functions/default/node_modules/next/dist/shared/lib/router/utils/app-paths.js",
@@ -4515,7 +4515,7 @@
       "format": "cjs"
     },
     ".open-next/server-functions/default/.next/server/app/disclosures/page.js": {
-      "bytes": 15937,
+      "bytes": 15951,
       "imports": [
         {
           "path": ".open-next/server-functions/default/node_modules/next/dist/shared/lib/router/utils/app-paths.js",
@@ -4601,7 +4601,7 @@
       "format": "cjs"
     },
     ".open-next/server-functions/default/.next/server/app/_not-found/page.js": {
-      "bytes": 15397,
+      "bytes": 15401,
       "imports": [
         {
           "path": ".open-next/server-functions/default/node_modules/next/dist/shared/lib/router/utils/app-paths.js",
@@ -4687,7 +4687,7 @@
       "format": "cjs"
     },
     ".open-next/server-functions/default/.next/server/app/icon.svg/route.js": {
-      "bytes": 586617,
+      "bytes": 586619,
       "imports": [
         {
           "path": ".open-next/server-functions/default/node_modules/next/dist/shared/lib/router/utils/app-paths.js",
@@ -4747,94 +4747,8 @@
       ],
       "format": "cjs"
     },
-    ".open-next/server-functions/default/.next/server/app/feedback/page.js": {
-      "bytes": 16039,
-      "imports": [
-        {
-          "path": ".open-next/server-functions/default/node_modules/next/dist/shared/lib/router/utils/app-paths.js",
-          "kind": "require-call",
-          "original": "next/dist/shared/lib/router/utils/app-paths"
-        },
-        {
-          "path": ".open-next/server-functions/default/node_modules/next/dist/server/app-render/after-task-async-storage.external.js",
-          "kind": "require-call",
-          "original": "next/dist/server/app-render/after-task-async-storage.external.js"
-        },
-        {
-          "path": ".open-next/server-functions/default/node_modules/next/dist/compiled/next-server/app-page.runtime.prod.js",
-          "kind": "require-call",
-          "original": "next/dist/compiled/next-server/app-page.runtime.prod.js"
-        },
-        {
-          "path": ".open-next/server-functions/default/node_modules/require-in-the-middle/index.js",
-          "kind": "require-call",
-          "original": "require-in-the-middle"
-        },
-        {
-          "path": ".open-next/server-functions/default/node_modules/next/dist/server/app-render/action-async-storage.external.js",
-          "kind": "require-call",
-          "original": "next/dist/server/app-render/action-async-storage.external.js"
-        },
-        {
-          "path": ".open-next/server-functions/default/node_modules/next/dist/shared/lib/router/utils/is-bot.js",
-          "kind": "require-call",
-          "original": "next/dist/shared/lib/router/utils/is-bot"
-        },
-        {
-          "path": "util",
-          "kind": "require-call",
-          "external": true
-        },
-        {
-          "path": "fs",
-          "kind": "require-call",
-          "external": true
-        },
-        {
-          "path": ".open-next/server-functions/default/node_modules/next/dist/server/app-render/work-async-storage.external.js",
-          "kind": "require-call",
-          "original": "next/dist/server/app-render/work-async-storage.external.js"
-        },
-        {
-          "path": "path",
-          "kind": "require-call",
-          "external": true
-        },
-        {
-          "path": ".open-next/server-functions/default/node_modules/next/dist/server/app-render/dynamic-access-async-storage.external.js",
-          "kind": "require-call",
-          "original": "next/dist/server/app-render/dynamic-access-async-storage.external.js"
-        },
-        {
-          "path": "crypto",
-          "kind": "require-call",
-          "external": true
-        },
-        {
-          "path": ".open-next/server-functions/default/node_modules/import-in-the-middle/index.js",
-          "kind": "require-call",
-          "original": "import-in-the-middle"
-        },
-        {
-          "path": ".open-next/server-functions/default/node_modules/next/dist/server/app-render/work-unit-async-storage.external.js",
-          "kind": "require-call",
-          "original": "next/dist/server/app-render/work-unit-async-storage.external.js"
-        },
-        {
-          "path": ".open-next/server-functions/default/node_modules/next/dist/shared/lib/no-fallback-error.external.js",
-          "kind": "require-call",
-          "original": "next/dist/shared/lib/no-fallback-error.external"
-        },
-        {
-          "path": ".open-next/server-functions/default/.next/server/webpack-runtime.js",
-          "kind": "require-call",
-          "original": "../../webpack-runtime.js"
-        }
-      ],
-      "format": "cjs"
-    },
     ".open-next/server-functions/default/.next/server/app/services/page.js": {
-      "bytes": 16049,
+      "bytes": 16063,
       "imports": [
         {
           "path": ".open-next/server-functions/default/node_modules/next/dist/shared/lib/router/utils/app-paths.js",
@@ -4919,180 +4833,8 @@
       ],
       "format": "cjs"
     },
-    ".open-next/server-functions/default/.next/server/app/founder/page.js": {
-      "bytes": 15913,
-      "imports": [
-        {
-          "path": ".open-next/server-functions/default/node_modules/next/dist/shared/lib/router/utils/app-paths.js",
-          "kind": "require-call",
-          "original": "next/dist/shared/lib/router/utils/app-paths"
-        },
-        {
-          "path": ".open-next/server-functions/default/node_modules/next/dist/server/app-render/after-task-async-storage.external.js",
-          "kind": "require-call",
-          "original": "next/dist/server/app-render/after-task-async-storage.external.js"
-        },
-        {
-          "path": ".open-next/server-functions/default/node_modules/next/dist/compiled/next-server/app-page.runtime.prod.js",
-          "kind": "require-call",
-          "original": "next/dist/compiled/next-server/app-page.runtime.prod.js"
-        },
-        {
-          "path": ".open-next/server-functions/default/node_modules/require-in-the-middle/index.js",
-          "kind": "require-call",
-          "original": "require-in-the-middle"
-        },
-        {
-          "path": ".open-next/server-functions/default/node_modules/next/dist/server/app-render/action-async-storage.external.js",
-          "kind": "require-call",
-          "original": "next/dist/server/app-render/action-async-storage.external.js"
-        },
-        {
-          "path": ".open-next/server-functions/default/node_modules/next/dist/shared/lib/router/utils/is-bot.js",
-          "kind": "require-call",
-          "original": "next/dist/shared/lib/router/utils/is-bot"
-        },
-        {
-          "path": "util",
-          "kind": "require-call",
-          "external": true
-        },
-        {
-          "path": "fs",
-          "kind": "require-call",
-          "external": true
-        },
-        {
-          "path": ".open-next/server-functions/default/node_modules/next/dist/server/app-render/work-async-storage.external.js",
-          "kind": "require-call",
-          "original": "next/dist/server/app-render/work-async-storage.external.js"
-        },
-        {
-          "path": "path",
-          "kind": "require-call",
-          "external": true
-        },
-        {
-          "path": ".open-next/server-functions/default/node_modules/next/dist/server/app-render/dynamic-access-async-storage.external.js",
-          "kind": "require-call",
-          "original": "next/dist/server/app-render/dynamic-access-async-storage.external.js"
-        },
-        {
-          "path": "crypto",
-          "kind": "require-call",
-          "external": true
-        },
-        {
-          "path": ".open-next/server-functions/default/node_modules/import-in-the-middle/index.js",
-          "kind": "require-call",
-          "original": "import-in-the-middle"
-        },
-        {
-          "path": ".open-next/server-functions/default/node_modules/next/dist/server/app-render/work-unit-async-storage.external.js",
-          "kind": "require-call",
-          "original": "next/dist/server/app-render/work-unit-async-storage.external.js"
-        },
-        {
-          "path": ".open-next/server-functions/default/node_modules/next/dist/shared/lib/no-fallback-error.external.js",
-          "kind": "require-call",
-          "original": "next/dist/shared/lib/no-fallback-error.external"
-        },
-        {
-          "path": ".open-next/server-functions/default/.next/server/webpack-runtime.js",
-          "kind": "require-call",
-          "original": "../../webpack-runtime.js"
-        }
-      ],
-      "format": "cjs"
-    },
-    ".open-next/server-functions/default/.next/server/app/gallery/page.js": {
-      "bytes": 15903,
-      "imports": [
-        {
-          "path": ".open-next/server-functions/default/node_modules/next/dist/shared/lib/router/utils/app-paths.js",
-          "kind": "require-call",
-          "original": "next/dist/shared/lib/router/utils/app-paths"
-        },
-        {
-          "path": ".open-next/server-functions/default/node_modules/next/dist/server/app-render/after-task-async-storage.external.js",
-          "kind": "require-call",
-          "original": "next/dist/server/app-render/after-task-async-storage.external.js"
-        },
-        {
-          "path": ".open-next/server-functions/default/node_modules/next/dist/compiled/next-server/app-page.runtime.prod.js",
-          "kind": "require-call",
-          "original": "next/dist/compiled/next-server/app-page.runtime.prod.js"
-        },
-        {
-          "path": ".open-next/server-functions/default/node_modules/require-in-the-middle/index.js",
-          "kind": "require-call",
-          "original": "require-in-the-middle"
-        },
-        {
-          "path": ".open-next/server-functions/default/node_modules/next/dist/server/app-render/action-async-storage.external.js",
-          "kind": "require-call",
-          "original": "next/dist/server/app-render/action-async-storage.external.js"
-        },
-        {
-          "path": ".open-next/server-functions/default/node_modules/next/dist/shared/lib/router/utils/is-bot.js",
-          "kind": "require-call",
-          "original": "next/dist/shared/lib/router/utils/is-bot"
-        },
-        {
-          "path": "util",
-          "kind": "require-call",
-          "external": true
-        },
-        {
-          "path": "fs",
-          "kind": "require-call",
-          "external": true
-        },
-        {
-          "path": ".open-next/server-functions/default/node_modules/next/dist/server/app-render/work-async-storage.external.js",
-          "kind": "require-call",
-          "original": "next/dist/server/app-render/work-async-storage.external.js"
-        },
-        {
-          "path": "path",
-          "kind": "require-call",
-          "external": true
-        },
-        {
-          "path": ".open-next/server-functions/default/node_modules/next/dist/server/app-render/dynamic-access-async-storage.external.js",
-          "kind": "require-call",
-          "original": "next/dist/server/app-render/dynamic-access-async-storage.external.js"
-        },
-        {
-          "path": "crypto",
-          "kind": "require-call",
-          "external": true
-        },
-        {
-          "path": ".open-next/server-functions/default/node_modules/import-in-the-middle/index.js",
-          "kind": "require-call",
-          "original": "import-in-the-middle"
-        },
-        {
-          "path": ".open-next/server-functions/default/node_modules/next/dist/server/app-render/work-unit-async-storage.external.js",
-          "kind": "require-call",
-          "original": "next/dist/server/app-render/work-unit-async-storage.external.js"
-        },
-        {
-          "path": ".open-next/server-functions/default/node_modules/next/dist/shared/lib/no-fallback-error.external.js",
-          "kind": "require-call",
-          "original": "next/dist/shared/lib/no-fallback-error.external"
-        },
-        {
-          "path": ".open-next/server-functions/default/.next/server/webpack-runtime.js",
-          "kind": "require-call",
-          "original": "../../webpack-runtime.js"
-        }
-      ],
-      "format": "cjs"
-    },
-    ".open-next/server-functions/default/.next/server/app/privacy/page.js": {
-      "bytes": 15897,
+    ".open-next/server-functions/default/.next/server/app/feedback/page.js": {
+      "bytes": 16053,
       "imports": [
         {
           "path": ".open-next/server-functions/default/node_modules/next/dist/shared/lib/router/utils/app-paths.js",
@@ -5178,7 +4920,265 @@
       "format": "cjs"
     },
     ".open-next/server-functions/default/.next/server/app/contact/page.js": {
-      "bytes": 16066,
+      "bytes": 16080,
+      "imports": [
+        {
+          "path": ".open-next/server-functions/default/node_modules/next/dist/shared/lib/router/utils/app-paths.js",
+          "kind": "require-call",
+          "original": "next/dist/shared/lib/router/utils/app-paths"
+        },
+        {
+          "path": ".open-next/server-functions/default/node_modules/next/dist/server/app-render/after-task-async-storage.external.js",
+          "kind": "require-call",
+          "original": "next/dist/server/app-render/after-task-async-storage.external.js"
+        },
+        {
+          "path": ".open-next/server-functions/default/node_modules/next/dist/compiled/next-server/app-page.runtime.prod.js",
+          "kind": "require-call",
+          "original": "next/dist/compiled/next-server/app-page.runtime.prod.js"
+        },
+        {
+          "path": ".open-next/server-functions/default/node_modules/require-in-the-middle/index.js",
+          "kind": "require-call",
+          "original": "require-in-the-middle"
+        },
+        {
+          "path": ".open-next/server-functions/default/node_modules/next/dist/server/app-render/action-async-storage.external.js",
+          "kind": "require-call",
+          "original": "next/dist/server/app-render/action-async-storage.external.js"
+        },
+        {
+          "path": ".open-next/server-functions/default/node_modules/next/dist/shared/lib/router/utils/is-bot.js",
+          "kind": "require-call",
+          "original": "next/dist/shared/lib/router/utils/is-bot"
+        },
+        {
+          "path": "util",
+          "kind": "require-call",
+          "external": true
+        },
+        {
+          "path": "fs",
+          "kind": "require-call",
+          "external": true
+        },
+        {
+          "path": ".open-next/server-functions/default/node_modules/next/dist/server/app-render/work-async-storage.external.js",
+          "kind": "require-call",
+          "original": "next/dist/server/app-render/work-async-storage.external.js"
+        },
+        {
+          "path": "path",
+          "kind": "require-call",
+          "external": true
+        },
+        {
+          "path": ".open-next/server-functions/default/node_modules/next/dist/server/app-render/dynamic-access-async-storage.external.js",
+          "kind": "require-call",
+          "original": "next/dist/server/app-render/dynamic-access-async-storage.external.js"
+        },
+        {
+          "path": "crypto",
+          "kind": "require-call",
+          "external": true
+        },
+        {
+          "path": ".open-next/server-functions/default/node_modules/import-in-the-middle/index.js",
+          "kind": "require-call",
+          "original": "import-in-the-middle"
+        },
+        {
+          "path": ".open-next/server-functions/default/node_modules/next/dist/server/app-render/work-unit-async-storage.external.js",
+          "kind": "require-call",
+          "original": "next/dist/server/app-render/work-unit-async-storage.external.js"
+        },
+        {
+          "path": ".open-next/server-functions/default/node_modules/next/dist/shared/lib/no-fallback-error.external.js",
+          "kind": "require-call",
+          "original": "next/dist/shared/lib/no-fallback-error.external"
+        },
+        {
+          "path": ".open-next/server-functions/default/.next/server/webpack-runtime.js",
+          "kind": "require-call",
+          "original": "../../webpack-runtime.js"
+        }
+      ],
+      "format": "cjs"
+    },
+    ".open-next/server-functions/default/.next/server/app/gallery/page.js": {
+      "bytes": 15917,
+      "imports": [
+        {
+          "path": ".open-next/server-functions/default/node_modules/next/dist/shared/lib/router/utils/app-paths.js",
+          "kind": "require-call",
+          "original": "next/dist/shared/lib/router/utils/app-paths"
+        },
+        {
+          "path": ".open-next/server-functions/default/node_modules/next/dist/server/app-render/after-task-async-storage.external.js",
+          "kind": "require-call",
+          "original": "next/dist/server/app-render/after-task-async-storage.external.js"
+        },
+        {
+          "path": ".open-next/server-functions/default/node_modules/next/dist/compiled/next-server/app-page.runtime.prod.js",
+          "kind": "require-call",
+          "original": "next/dist/compiled/next-server/app-page.runtime.prod.js"
+        },
+        {
+          "path": ".open-next/server-functions/default/node_modules/require-in-the-middle/index.js",
+          "kind": "require-call",
+          "original": "require-in-the-middle"
+        },
+        {
+          "path": ".open-next/server-functions/default/node_modules/next/dist/server/app-render/action-async-storage.external.js",
+          "kind": "require-call",
+          "original": "next/dist/server/app-render/action-async-storage.external.js"
+        },
+        {
+          "path": ".open-next/server-functions/default/node_modules/next/dist/shared/lib/router/utils/is-bot.js",
+          "kind": "require-call",
+          "original": "next/dist/shared/lib/router/utils/is-bot"
+        },
+        {
+          "path": "util",
+          "kind": "require-call",
+          "external": true
+        },
+        {
+          "path": "fs",
+          "kind": "require-call",
+          "external": true
+        },
+        {
+          "path": ".open-next/server-functions/default/node_modules/next/dist/server/app-render/work-async-storage.external.js",
+          "kind": "require-call",
+          "original": "next/dist/server/app-render/work-async-storage.external.js"
+        },
+        {
+          "path": "path",
+          "kind": "require-call",
+          "external": true
+        },
+        {
+          "path": ".open-next/server-functions/default/node_modules/next/dist/server/app-render/dynamic-access-async-storage.external.js",
+          "kind": "require-call",
+          "original": "next/dist/server/app-render/dynamic-access-async-storage.external.js"
+        },
+        {
+          "path": "crypto",
+          "kind": "require-call",
+          "external": true
+        },
+        {
+          "path": ".open-next/server-functions/default/node_modules/import-in-the-middle/index.js",
+          "kind": "require-call",
+          "original": "import-in-the-middle"
+        },
+        {
+          "path": ".open-next/server-functions/default/node_modules/next/dist/server/app-render/work-unit-async-storage.external.js",
+          "kind": "require-call",
+          "original": "next/dist/server/app-render/work-unit-async-storage.external.js"
+        },
+        {
+          "path": ".open-next/server-functions/default/node_modules/next/dist/shared/lib/no-fallback-error.external.js",
+          "kind": "require-call",
+          "original": "next/dist/shared/lib/no-fallback-error.external"
+        },
+        {
+          "path": ".open-next/server-functions/default/.next/server/webpack-runtime.js",
+          "kind": "require-call",
+          "original": "../../webpack-runtime.js"
+        }
+      ],
+      "format": "cjs"
+    },
+    ".open-next/server-functions/default/.next/server/app/privacy/page.js": {
+      "bytes": 15911,
+      "imports": [
+        {
+          "path": ".open-next/server-functions/default/node_modules/next/dist/shared/lib/router/utils/app-paths.js",
+          "kind": "require-call",
+          "original": "next/dist/shared/lib/router/utils/app-paths"
+        },
+        {
+          "path": ".open-next/server-functions/default/node_modules/next/dist/server/app-render/after-task-async-storage.external.js",
+          "kind": "require-call",
+          "original": "next/dist/server/app-render/after-task-async-storage.external.js"
+        },
+        {
+          "path": ".open-next/server-functions/default/node_modules/next/dist/compiled/next-server/app-page.runtime.prod.js",
+          "kind": "require-call",
+          "original": "next/dist/compiled/next-server/app-page.runtime.prod.js"
+        },
+        {
+          "path": ".open-next/server-functions/default/node_modules/require-in-the-middle/index.js",
+          "kind": "require-call",
+          "original": "require-in-the-middle"
+        },
+        {
+          "path": ".open-next/server-functions/default/node_modules/next/dist/server/app-render/action-async-storage.external.js",
+          "kind": "require-call",
+          "original": "next/dist/server/app-render/action-async-storage.external.js"
+        },
+        {
+          "path": ".open-next/server-functions/default/node_modules/next/dist/shared/lib/router/utils/is-bot.js",
+          "kind": "require-call",
+          "original": "next/dist/shared/lib/router/utils/is-bot"
+        },
+        {
+          "path": "util",
+          "kind": "require-call",
+          "external": true
+        },
+        {
+          "path": "fs",
+          "kind": "require-call",
+          "external": true
+        },
+        {
+          "path": ".open-next/server-functions/default/node_modules/next/dist/server/app-render/work-async-storage.external.js",
+          "kind": "require-call",
+          "original": "next/dist/server/app-render/work-async-storage.external.js"
+        },
+        {
+          "path": "path",
+          "kind": "require-call",
+          "external": true
+        },
+        {
+          "path": ".open-next/server-functions/default/node_modules/next/dist/server/app-render/dynamic-access-async-storage.external.js",
+          "kind": "require-call",
+          "original": "next/dist/server/app-render/dynamic-access-async-storage.external.js"
+        },
+        {
+          "path": "crypto",
+          "kind": "require-call",
+          "external": true
+        },
+        {
+          "path": ".open-next/server-functions/default/node_modules/import-in-the-middle/index.js",
+          "kind": "require-call",
+          "original": "import-in-the-middle"
+        },
+        {
+          "path": ".open-next/server-functions/default/node_modules/next/dist/server/app-render/work-unit-async-storage.external.js",
+          "kind": "require-call",
+          "original": "next/dist/server/app-render/work-unit-async-storage.external.js"
+        },
+        {
+          "path": ".open-next/server-functions/default/node_modules/next/dist/shared/lib/no-fallback-error.external.js",
+          "kind": "require-call",
+          "original": "next/dist/shared/lib/no-fallback-error.external"
+        },
+        {
+          "path": ".open-next/server-functions/default/.next/server/webpack-runtime.js",
+          "kind": "require-call",
+          "original": "../../webpack-runtime.js"
+        }
+      ],
+      "format": "cjs"
+    },
+    ".open-next/server-functions/default/.next/server/app/founder/page.js": {
+      "bytes": 15927,
       "imports": [
         {
           "path": ".open-next/server-functions/default/node_modules/next/dist/shared/lib/router/utils/app-paths.js",
@@ -5269,7 +5269,7 @@
       "format": "cjs"
     },
     ".open-next/server-functions/default/node_modules/react/jsx-runtime.js": {
-      "bytes": 202,
+      "bytes": 210,
       "imports": [
         {
           "path": ".open-next/server-functions/default/node_modules/react/cjs/react-jsx-runtime.production.js",
@@ -5316,7 +5316,7 @@
       "format": "cjs"
     },
     ".open-next/server-functions/default/node_modules/react-dom/index.js": {
-      "bytes": 1343,
+      "bytes": 1359,
       "imports": [
         {
           "path": ".open-next/server-functions/default/node_modules/react-dom/cjs/react-dom.production.js",
@@ -5390,7 +5390,7 @@
       "format": "cjs"
     },
     ".open-next/server-functions/default/node_modules/next/dist/compiled/next-server/pages.runtime.prod.js": {
-      "bytes": 135583,
+      "bytes": 135580,
       "imports": [
         {
           "path": "url",
@@ -5495,17 +5495,17 @@
         {
           "path": ".open-next/server-functions/default/composable-cache.cjs",
           "kind": "require-call",
-          "original": "/home/akash-bhandari/app/FinopiaUI/.open-next/server-functions/default/composable-cache.cjs"
+          "original": "C:/Users/aakas/Desktop/FinopiaUI/.open-next/server-functions/default/composable-cache.cjs"
         },
         {
           "path": ".open-next/server-functions/default/composable-cache.cjs",
           "kind": "require-call",
-          "original": "/home/akash-bhandari/app/FinopiaUI/.open-next/server-functions/default/composable-cache.cjs"
+          "original": "C:/Users/aakas/Desktop/FinopiaUI/.open-next/server-functions/default/composable-cache.cjs"
         },
         {
           "path": ".open-next/server-functions/default/cache.cjs",
           "kind": "require-call",
-          "original": "/home/akash-bhandari/app/FinopiaUI/.open-next/server-functions/default/cache.cjs"
+          "original": "C:/Users/aakas/Desktop/FinopiaUI/.open-next/server-functions/default/cache.cjs"
         },
         {
           "path": ".open-next/server-functions/default/node_modules/react/jsx-runtime.js",
@@ -5561,94 +5561,8 @@
       ],
       "format": "cjs"
     },
-    ".open-next/server-functions/default/.next/server/app/terms/page.js": {
-      "bytes": 15866,
-      "imports": [
-        {
-          "path": ".open-next/server-functions/default/node_modules/next/dist/shared/lib/router/utils/app-paths.js",
-          "kind": "require-call",
-          "original": "next/dist/shared/lib/router/utils/app-paths"
-        },
-        {
-          "path": ".open-next/server-functions/default/node_modules/next/dist/server/app-render/after-task-async-storage.external.js",
-          "kind": "require-call",
-          "original": "next/dist/server/app-render/after-task-async-storage.external.js"
-        },
-        {
-          "path": ".open-next/server-functions/default/node_modules/next/dist/compiled/next-server/app-page.runtime.prod.js",
-          "kind": "require-call",
-          "original": "next/dist/compiled/next-server/app-page.runtime.prod.js"
-        },
-        {
-          "path": ".open-next/server-functions/default/node_modules/require-in-the-middle/index.js",
-          "kind": "require-call",
-          "original": "require-in-the-middle"
-        },
-        {
-          "path": ".open-next/server-functions/default/node_modules/next/dist/server/app-render/action-async-storage.external.js",
-          "kind": "require-call",
-          "original": "next/dist/server/app-render/action-async-storage.external.js"
-        },
-        {
-          "path": ".open-next/server-functions/default/node_modules/next/dist/shared/lib/router/utils/is-bot.js",
-          "kind": "require-call",
-          "original": "next/dist/shared/lib/router/utils/is-bot"
-        },
-        {
-          "path": "util",
-          "kind": "require-call",
-          "external": true
-        },
-        {
-          "path": "fs",
-          "kind": "require-call",
-          "external": true
-        },
-        {
-          "path": ".open-next/server-functions/default/node_modules/next/dist/server/app-render/work-async-storage.external.js",
-          "kind": "require-call",
-          "original": "next/dist/server/app-render/work-async-storage.external.js"
-        },
-        {
-          "path": "path",
-          "kind": "require-call",
-          "external": true
-        },
-        {
-          "path": ".open-next/server-functions/default/node_modules/next/dist/server/app-render/dynamic-access-async-storage.external.js",
-          "kind": "require-call",
-          "original": "next/dist/server/app-render/dynamic-access-async-storage.external.js"
-        },
-        {
-          "path": "crypto",
-          "kind": "require-call",
-          "external": true
-        },
-        {
-          "path": ".open-next/server-functions/default/node_modules/import-in-the-middle/index.js",
-          "kind": "require-call",
-          "original": "import-in-the-middle"
-        },
-        {
-          "path": ".open-next/server-functions/default/node_modules/next/dist/server/app-render/work-unit-async-storage.external.js",
-          "kind": "require-call",
-          "original": "next/dist/server/app-render/work-unit-async-storage.external.js"
-        },
-        {
-          "path": ".open-next/server-functions/default/node_modules/next/dist/shared/lib/no-fallback-error.external.js",
-          "kind": "require-call",
-          "original": "next/dist/shared/lib/no-fallback-error.external"
-        },
-        {
-          "path": ".open-next/server-functions/default/.next/server/webpack-runtime.js",
-          "kind": "require-call",
-          "original": "../../webpack-runtime.js"
-        }
-      ],
-      "format": "cjs"
-    },
     ".open-next/server-functions/default/.next/server/app/blogs/page.js": {
-      "bytes": 16033,
+      "bytes": 16047,
       "imports": [
         {
           "path": ".open-next/server-functions/default/node_modules/next/dist/shared/lib/router/utils/app-paths.js",
@@ -5734,7 +5648,93 @@
       "format": "cjs"
     },
     ".open-next/server-functions/default/.next/server/app/about/page.js": {
-      "bytes": 16070,
+      "bytes": 16086,
+      "imports": [
+        {
+          "path": ".open-next/server-functions/default/node_modules/next/dist/shared/lib/router/utils/app-paths.js",
+          "kind": "require-call",
+          "original": "next/dist/shared/lib/router/utils/app-paths"
+        },
+        {
+          "path": ".open-next/server-functions/default/node_modules/next/dist/server/app-render/after-task-async-storage.external.js",
+          "kind": "require-call",
+          "original": "next/dist/server/app-render/after-task-async-storage.external.js"
+        },
+        {
+          "path": ".open-next/server-functions/default/node_modules/next/dist/compiled/next-server/app-page.runtime.prod.js",
+          "kind": "require-call",
+          "original": "next/dist/compiled/next-server/app-page.runtime.prod.js"
+        },
+        {
+          "path": ".open-next/server-functions/default/node_modules/require-in-the-middle/index.js",
+          "kind": "require-call",
+          "original": "require-in-the-middle"
+        },
+        {
+          "path": ".open-next/server-functions/default/node_modules/next/dist/server/app-render/action-async-storage.external.js",
+          "kind": "require-call",
+          "original": "next/dist/server/app-render/action-async-storage.external.js"
+        },
+        {
+          "path": ".open-next/server-functions/default/node_modules/next/dist/shared/lib/router/utils/is-bot.js",
+          "kind": "require-call",
+          "original": "next/dist/shared/lib/router/utils/is-bot"
+        },
+        {
+          "path": "util",
+          "kind": "require-call",
+          "external": true
+        },
+        {
+          "path": "fs",
+          "kind": "require-call",
+          "external": true
+        },
+        {
+          "path": ".open-next/server-functions/default/node_modules/next/dist/server/app-render/work-async-storage.external.js",
+          "kind": "require-call",
+          "original": "next/dist/server/app-render/work-async-storage.external.js"
+        },
+        {
+          "path": "path",
+          "kind": "require-call",
+          "external": true
+        },
+        {
+          "path": ".open-next/server-functions/default/node_modules/next/dist/server/app-render/dynamic-access-async-storage.external.js",
+          "kind": "require-call",
+          "original": "next/dist/server/app-render/dynamic-access-async-storage.external.js"
+        },
+        {
+          "path": "crypto",
+          "kind": "require-call",
+          "external": true
+        },
+        {
+          "path": ".open-next/server-functions/default/node_modules/import-in-the-middle/index.js",
+          "kind": "require-call",
+          "original": "import-in-the-middle"
+        },
+        {
+          "path": ".open-next/server-functions/default/node_modules/next/dist/server/app-render/work-unit-async-storage.external.js",
+          "kind": "require-call",
+          "original": "next/dist/server/app-render/work-unit-async-storage.external.js"
+        },
+        {
+          "path": ".open-next/server-functions/default/node_modules/next/dist/shared/lib/no-fallback-error.external.js",
+          "kind": "require-call",
+          "original": "next/dist/shared/lib/no-fallback-error.external"
+        },
+        {
+          "path": ".open-next/server-functions/default/.next/server/webpack-runtime.js",
+          "kind": "require-call",
+          "original": "../../webpack-runtime.js"
+        }
+      ],
+      "format": "cjs"
+    },
+    ".open-next/server-functions/default/.next/server/app/terms/page.js": {
+      "bytes": 15880,
       "imports": [
         {
           "path": ".open-next/server-functions/default/node_modules/next/dist/shared/lib/router/utils/app-paths.js",
@@ -5820,7 +5820,7 @@
       "format": "cjs"
     },
     ".open-next/server-functions/default/.next/server/app/book/page.js": {
-      "bytes": 26484,
+      "bytes": 29083,
       "imports": [
         {
           "path": ".open-next/server-functions/default/node_modules/next/dist/shared/lib/router/utils/app-paths.js",
@@ -5973,7 +5973,7 @@
       "format": "cjs"
     },
     ".open-next/server-functions/default/.next/server/app/page.js": {
-      "bytes": 42624,
+      "bytes": 43926,
       "imports": [
         {
           "path": ".open-next/server-functions/default/node_modules/next/dist/shared/lib/router/utils/app-paths.js",
@@ -6059,7 +6059,7 @@
       "format": "cjs"
     },
     ".open-next/server-functions/default/node_modules/next/dist/server/require.js": {
-      "bytes": 40468,
+      "bytes": 40133,
       "imports": [
         {
           "path": "path",
@@ -6109,112 +6109,112 @@
         {
           "path": ".open-next/server-functions/default/.next/server/app/financial-literacy/page.js",
           "kind": "require-call",
-          "original": "/home/akash-bhandari/app/FinopiaUI/.open-next/server-functions/default/.next/server/app/financial-literacy/page.js"
+          "original": "C:\\Users\\aakas\\Desktop\\FinopiaUI\\.open-next\\server-functions\\default\\.next\\server\\app\\financial-literacy\\page.js"
         },
         {
           "path": ".open-next/server-functions/default/.next/server/app/sitemap.xml/route.js",
           "kind": "require-call",
-          "original": "/home/akash-bhandari/app/FinopiaUI/.open-next/server-functions/default/.next/server/app/sitemap.xml/route.js"
+          "original": "C:\\Users\\aakas\\Desktop\\FinopiaUI\\.open-next\\server-functions\\default\\.next\\server\\app\\sitemap.xml\\route.js"
         },
         {
           "path": ".open-next/server-functions/default/.next/server/app/blogs/[slug]/page.js",
           "kind": "require-call",
-          "original": "/home/akash-bhandari/app/FinopiaUI/.open-next/server-functions/default/.next/server/app/blogs/[slug]/page.js"
+          "original": "C:\\Users\\aakas\\Desktop\\FinopiaUI\\.open-next\\server-functions\\default\\.next\\server\\app\\blogs\\[slug]\\page.js"
         },
         {
           "path": ".open-next/server-functions/default/.next/server/app/testimonials/page.js",
           "kind": "require-call",
-          "original": "/home/akash-bhandari/app/FinopiaUI/.open-next/server-functions/default/.next/server/app/testimonials/page.js"
+          "original": "C:\\Users\\aakas\\Desktop\\FinopiaUI\\.open-next\\server-functions\\default\\.next\\server\\app\\testimonials\\page.js"
         },
         {
           "path": ".open-next/server-functions/default/.next/server/app/robots.txt/route.js",
           "kind": "require-call",
-          "original": "/home/akash-bhandari/app/FinopiaUI/.open-next/server-functions/default/.next/server/app/robots.txt/route.js"
+          "original": "C:\\Users\\aakas\\Desktop\\FinopiaUI\\.open-next\\server-functions\\default\\.next\\server\\app\\robots.txt\\route.js"
         },
         {
           "path": ".open-next/server-functions/default/.next/server/app/disclosures/page.js",
           "kind": "require-call",
-          "original": "/home/akash-bhandari/app/FinopiaUI/.open-next/server-functions/default/.next/server/app/disclosures/page.js"
+          "original": "C:\\Users\\aakas\\Desktop\\FinopiaUI\\.open-next\\server-functions\\default\\.next\\server\\app\\disclosures\\page.js"
         },
         {
           "path": ".open-next/server-functions/default/.next/server/app/_not-found/page.js",
           "kind": "require-call",
-          "original": "/home/akash-bhandari/app/FinopiaUI/.open-next/server-functions/default/.next/server/app/_not-found/page.js"
+          "original": "C:\\Users\\aakas\\Desktop\\FinopiaUI\\.open-next\\server-functions\\default\\.next\\server\\app\\_not-found\\page.js"
         },
         {
           "path": ".open-next/server-functions/default/.next/server/app/icon.svg/route.js",
           "kind": "require-call",
-          "original": "/home/akash-bhandari/app/FinopiaUI/.open-next/server-functions/default/.next/server/app/icon.svg/route.js"
-        },
-        {
-          "path": ".open-next/server-functions/default/.next/server/app/feedback/page.js",
-          "kind": "require-call",
-          "original": "/home/akash-bhandari/app/FinopiaUI/.open-next/server-functions/default/.next/server/app/feedback/page.js"
+          "original": "C:\\Users\\aakas\\Desktop\\FinopiaUI\\.open-next\\server-functions\\default\\.next\\server\\app\\icon.svg\\route.js"
         },
         {
           "path": ".open-next/server-functions/default/.next/server/app/services/page.js",
           "kind": "require-call",
-          "original": "/home/akash-bhandari/app/FinopiaUI/.open-next/server-functions/default/.next/server/app/services/page.js"
+          "original": "C:\\Users\\aakas\\Desktop\\FinopiaUI\\.open-next\\server-functions\\default\\.next\\server\\app\\services\\page.js"
         },
         {
-          "path": ".open-next/server-functions/default/.next/server/app/founder/page.js",
+          "path": ".open-next/server-functions/default/.next/server/app/feedback/page.js",
           "kind": "require-call",
-          "original": "/home/akash-bhandari/app/FinopiaUI/.open-next/server-functions/default/.next/server/app/founder/page.js"
-        },
-        {
-          "path": ".open-next/server-functions/default/.next/server/app/gallery/page.js",
-          "kind": "require-call",
-          "original": "/home/akash-bhandari/app/FinopiaUI/.open-next/server-functions/default/.next/server/app/gallery/page.js"
-        },
-        {
-          "path": ".open-next/server-functions/default/.next/server/app/privacy/page.js",
-          "kind": "require-call",
-          "original": "/home/akash-bhandari/app/FinopiaUI/.open-next/server-functions/default/.next/server/app/privacy/page.js"
+          "original": "C:\\Users\\aakas\\Desktop\\FinopiaUI\\.open-next\\server-functions\\default\\.next\\server\\app\\feedback\\page.js"
         },
         {
           "path": ".open-next/server-functions/default/.next/server/app/contact/page.js",
           "kind": "require-call",
-          "original": "/home/akash-bhandari/app/FinopiaUI/.open-next/server-functions/default/.next/server/app/contact/page.js"
+          "original": "C:\\Users\\aakas\\Desktop\\FinopiaUI\\.open-next\\server-functions\\default\\.next\\server\\app\\contact\\page.js"
+        },
+        {
+          "path": ".open-next/server-functions/default/.next/server/app/gallery/page.js",
+          "kind": "require-call",
+          "original": "C:\\Users\\aakas\\Desktop\\FinopiaUI\\.open-next\\server-functions\\default\\.next\\server\\app\\gallery\\page.js"
+        },
+        {
+          "path": ".open-next/server-functions/default/.next/server/app/privacy/page.js",
+          "kind": "require-call",
+          "original": "C:\\Users\\aakas\\Desktop\\FinopiaUI\\.open-next\\server-functions\\default\\.next\\server\\app\\privacy\\page.js"
+        },
+        {
+          "path": ".open-next/server-functions/default/.next/server/app/founder/page.js",
+          "kind": "require-call",
+          "original": "C:\\Users\\aakas\\Desktop\\FinopiaUI\\.open-next\\server-functions\\default\\.next\\server\\app\\founder\\page.js"
         },
         {
           "path": ".open-next/server-functions/default/.next/server/pages/_document.js",
           "kind": "require-call",
-          "original": "/home/akash-bhandari/app/FinopiaUI/.open-next/server-functions/default/.next/server/pages/_document.js"
-        },
-        {
-          "path": ".open-next/server-functions/default/.next/server/app/terms/page.js",
-          "kind": "require-call",
-          "original": "/home/akash-bhandari/app/FinopiaUI/.open-next/server-functions/default/.next/server/app/terms/page.js"
+          "original": "C:\\Users\\aakas\\Desktop\\FinopiaUI\\.open-next\\server-functions\\default\\.next\\server\\pages\\_document.js"
         },
         {
           "path": ".open-next/server-functions/default/.next/server/app/blogs/page.js",
           "kind": "require-call",
-          "original": "/home/akash-bhandari/app/FinopiaUI/.open-next/server-functions/default/.next/server/app/blogs/page.js"
+          "original": "C:\\Users\\aakas\\Desktop\\FinopiaUI\\.open-next\\server-functions\\default\\.next\\server\\app\\blogs\\page.js"
         },
         {
           "path": ".open-next/server-functions/default/.next/server/app/about/page.js",
           "kind": "require-call",
-          "original": "/home/akash-bhandari/app/FinopiaUI/.open-next/server-functions/default/.next/server/app/about/page.js"
+          "original": "C:\\Users\\aakas\\Desktop\\FinopiaUI\\.open-next\\server-functions\\default\\.next\\server\\app\\about\\page.js"
+        },
+        {
+          "path": ".open-next/server-functions/default/.next/server/app/terms/page.js",
+          "kind": "require-call",
+          "original": "C:\\Users\\aakas\\Desktop\\FinopiaUI\\.open-next\\server-functions\\default\\.next\\server\\app\\terms\\page.js"
         },
         {
           "path": ".open-next/server-functions/default/.next/server/app/book/page.js",
           "kind": "require-call",
-          "original": "/home/akash-bhandari/app/FinopiaUI/.open-next/server-functions/default/.next/server/app/book/page.js"
+          "original": "C:\\Users\\aakas\\Desktop\\FinopiaUI\\.open-next\\server-functions\\default\\.next\\server\\app\\book\\page.js"
         },
         {
           "path": ".open-next/server-functions/default/.next/server/pages/_error.js",
           "kind": "require-call",
-          "original": "/home/akash-bhandari/app/FinopiaUI/.open-next/server-functions/default/.next/server/pages/_error.js"
+          "original": "C:\\Users\\aakas\\Desktop\\FinopiaUI\\.open-next\\server-functions\\default\\.next\\server\\pages\\_error.js"
         },
         {
           "path": ".open-next/server-functions/default/.next/server/pages/_app.js",
           "kind": "require-call",
-          "original": "/home/akash-bhandari/app/FinopiaUI/.open-next/server-functions/default/.next/server/pages/_app.js"
+          "original": "C:\\Users\\aakas\\Desktop\\FinopiaUI\\.open-next\\server-functions\\default\\.next\\server\\pages\\_app.js"
         },
         {
           "path": ".open-next/server-functions/default/.next/server/app/page.js",
           "kind": "require-call",
-          "original": "/home/akash-bhandari/app/FinopiaUI/.open-next/server-functions/default/.next/server/app/page.js"
+          "original": "C:\\Users\\aakas\\Desktop\\FinopiaUI\\.open-next\\server-functions\\default\\.next\\server\\app\\page.js"
         }
       ],
       "format": "cjs"
@@ -6726,22 +6726,22 @@
       "format": "cjs"
     },
     ".open-next/server-functions/default/node_modules/next/dist/server/lib/module-loader/node-module-loader.js": {
-      "bytes": 890,
+      "bytes": 920,
       "imports": [
         {
           "path": ".open-next/server-functions/default/.next/server/pages/_document.js",
           "kind": "require-call",
-          "original": "/home/akash-bhandari/app/FinopiaUI/.open-next/server-functions/default/.next/server/pages/_document.js"
+          "original": "C:\\Users\\aakas\\Desktop\\FinopiaUI\\.open-next\\server-functions\\default\\.next\\server\\pages\\_document.js"
         },
         {
           "path": ".open-next/server-functions/default/.next/server/pages/_error.js",
           "kind": "require-call",
-          "original": "/home/akash-bhandari/app/FinopiaUI/.open-next/server-functions/default/.next/server/pages/_error.js"
+          "original": "C:\\Users\\aakas\\Desktop\\FinopiaUI\\.open-next\\server-functions\\default\\.next\\server\\pages\\_error.js"
         },
         {
           "path": ".open-next/server-functions/default/.next/server/pages/_app.js",
           "kind": "require-call",
-          "original": "/home/akash-bhandari/app/FinopiaUI/.open-next/server-functions/default/.next/server/pages/_app.js"
+          "original": "C:\\Users\\aakas\\Desktop\\FinopiaUI\\.open-next\\server-functions\\default\\.next\\server\\pages\\_app.js"
         }
       ],
       "format": "cjs"
@@ -6820,7 +6820,7 @@
       "format": "cjs"
     },
     ".open-next/server-functions/default/node_modules/next/dist/server/next-server.js": {
-      "bytes": 52540,
+      "bytes": 52827,
       "imports": [
         {
           "path": ".open-next/server-functions/default/node_modules/next/dist/server/node-environment.js",
@@ -7125,17 +7125,17 @@
         {
           "path": ".open-next/server-functions/default/composable-cache.cjs",
           "kind": "require-call",
-          "original": "/home/akash-bhandari/app/FinopiaUI/.open-next/server-functions/default/composable-cache.cjs"
+          "original": "C:/Users/aakas/Desktop/FinopiaUI/.open-next/server-functions/default/composable-cache.cjs"
         },
         {
           "path": ".open-next/server-functions/default/composable-cache.cjs",
           "kind": "require-call",
-          "original": "/home/akash-bhandari/app/FinopiaUI/.open-next/server-functions/default/composable-cache.cjs"
+          "original": "C:/Users/aakas/Desktop/FinopiaUI/.open-next/server-functions/default/composable-cache.cjs"
         },
         {
           "path": ".open-next/server-functions/default/cache.cjs",
           "kind": "require-call",
-          "original": "/home/akash-bhandari/app/FinopiaUI/.open-next/server-functions/default/cache.cjs"
+          "original": "C:/Users/aakas/Desktop/FinopiaUI/.open-next/server-functions/default/cache.cjs"
         },
         {
           "path": ".open-next/server-functions/default/node_modules/next/dist/experimental/testmode/server.js",
@@ -7151,7 +7151,7 @@
       "format": "esm"
     },
     ".open-next/server-functions/default/index.mjs": {
-      "bytes": 92004,
+      "bytes": 92008,
       "imports": [
         {
           "path": "node:module",
@@ -7441,12 +7441,12 @@
           "external": true
         },
         {
-          "path": "@builder.io/partytown/integration",
+          "path": "@emotion/is-prop-valid",
           "kind": "require-call",
           "external": true
         },
         {
-          "path": "@emotion/is-prop-valid",
+          "path": "@builder.io/partytown/integration",
           "kind": "require-call",
           "external": true
         },
@@ -8119,7 +8119,7 @@
           "bytesInOutput": 9372
         },
         ".open-next/server-functions/default/node_modules/next/dist/lib/find-pages-dir.js": {
-          "bytesInOutput": 1144
+          "bytesInOutput": 1145
         },
         ".open-next/server-functions/default/node_modules/next/dist/server/web/spec-extension/adapters/reflect.js": {
           "bytesInOutput": 702
@@ -8509,7 +8509,7 @@
           "bytesInOutput": 2614
         },
         ".open-next/server-functions/default/node_modules/next/dist/server/send-response.js": {
-          "bytesInOutput": 1278
+          "bytesInOutput": 1389
         },
         ".open-next/server-functions/default/node_modules/next/dist/server/lib/match-next-data-pathname.js": {
           "bytesInOutput": 550
@@ -8626,7 +8626,7 @@
           "bytesInOutput": 708
         },
         ".open-next/server-functions/default/node_modules/next/dist/server/web/adapter.js": {
-          "bytesInOutput": 10016
+          "bytesInOutput": 10215
         },
         ".open-next/server-functions/default/node_modules/next/dist/lib/fallback.js": {
           "bytesInOutput": 1837
@@ -8656,13 +8656,13 @@
           "bytesInOutput": 586
         },
         ".open-next/server-functions/default/.next/server/app/sitemap.xml/route_client-reference-manifest.js": {
-          "bytesInOutput": 9594
+          "bytesInOutput": 9835
         },
         ".open-next/server-functions/default/.next/server/app/robots.txt/route_client-reference-manifest.js": {
-          "bytesInOutput": 9592
+          "bytesInOutput": 9833
         },
         ".open-next/server-functions/default/node_modules/next/dist/server/load-manifest.external.js": {
-          "bytesInOutput": 112515
+          "bytesInOutput": 116286
         },
         ".open-next/server-functions/default/node_modules/next/dist/server/app-render/action-async-storage-instance.js": {
           "bytesInOutput": 501
@@ -8754,17 +8754,17 @@
         ".open-next/server-functions/default/node_modules/import-in-the-middle/index.js": {
           "bytesInOutput": 3305
         },
-        ".open-next/server-functions/default/.next/server/chunks/272.js": {
-          "bytesInOutput": 81365
+        ".open-next/server-functions/default/.next/server/chunks/149.js": {
+          "bytesInOutput": 548403
         },
         ".open-next/server-functions/default/.next/server/chunks/37.js": {
           "bytesInOutput": 119658
         },
+        ".open-next/server-functions/default/.next/server/chunks/428.js": {
+          "bytesInOutput": 84578
+        },
         ".open-next/server-functions/default/.next/server/chunks/445.js": {
           "bytesInOutput": 121855
-        },
-        ".open-next/server-functions/default/.next/server/chunks/45.js": {
-          "bytesInOutput": 29198
         },
         ".open-next/server-functions/default/.next/server/chunks/467.js": {
           "bytesInOutput": 103955
@@ -8773,67 +8773,67 @@
           "bytesInOutput": 72179
         },
         ".open-next/server-functions/default/.next/server/chunks/692.js": {
-          "bytesInOutput": 31988
+          "bytesInOutput": 32065
+        },
+        ".open-next/server-functions/default/.next/server/chunks/83.js": {
+          "bytesInOutput": 29266
         },
         ".open-next/server-functions/default/.next/server/chunks/840.js": {
           "bytesInOutput": 228401
         },
         ".open-next/server-functions/default/.next/server/chunks/897.js": {
-          "bytesInOutput": 160919
+          "bytesInOutput": 160920
         },
         ".open-next/server-functions/default/.next/server/chunks/972.js": {
           "bytesInOutput": 54243
-        },
-        ".open-next/server-functions/default/.next/server/chunks/975.js": {
-          "bytesInOutput": 548329
         },
         ".open-next/server-functions/default/.next/server/webpack-runtime.js": {
           "bytesInOutput": 2067
         },
         ".open-next/server-functions/default/.next/server/app/financial-literacy/page.js": {
-          "bytesInOutput": 16342
+          "bytesInOutput": 16356
         },
         ".open-next/server-functions/default/node_modules/next/dist/compiled/next-server/app-route.runtime.prod.js": {
           "bytesInOutput": 177960
         },
         ".open-next/server-functions/default/.next/server/app/sitemap.xml/route.js": {
-          "bytesInOutput": 12201
+          "bytesInOutput": 12205
         },
         ".open-next/server-functions/default/.next/server/app/blogs/[slug]/page.js": {
-          "bytesInOutput": 25110
+          "bytesInOutput": 25131
         },
         ".open-next/server-functions/default/.next/server/app/testimonials/page.js": {
-          "bytesInOutput": 16107
+          "bytesInOutput": 16121
         },
         ".open-next/server-functions/default/.next/server/app/robots.txt/route.js": {
           "bytesInOutput": 11549
         },
         ".open-next/server-functions/default/.next/server/app/disclosures/page.js": {
-          "bytesInOutput": 16110
+          "bytesInOutput": 16124
         },
         ".open-next/server-functions/default/.next/server/app/_not-found/page.js": {
-          "bytesInOutput": 15524
+          "bytesInOutput": 15528
         },
         ".open-next/server-functions/default/.next/server/app/icon.svg/route.js": {
-          "bytesInOutput": 586692
-        },
-        ".open-next/server-functions/default/.next/server/app/feedback/page.js": {
-          "bytesInOutput": 16203
+          "bytesInOutput": 586694
         },
         ".open-next/server-functions/default/.next/server/app/services/page.js": {
-          "bytesInOutput": 16201
+          "bytesInOutput": 16215
         },
-        ".open-next/server-functions/default/.next/server/app/founder/page.js": {
-          "bytesInOutput": 16076
-        },
-        ".open-next/server-functions/default/.next/server/app/gallery/page.js": {
-          "bytesInOutput": 16072
-        },
-        ".open-next/server-functions/default/.next/server/app/privacy/page.js": {
-          "bytesInOutput": 16061
+        ".open-next/server-functions/default/.next/server/app/feedback/page.js": {
+          "bytesInOutput": 16217
         },
         ".open-next/server-functions/default/.next/server/app/contact/page.js": {
-          "bytesInOutput": 16224
+          "bytesInOutput": 16237
+        },
+        ".open-next/server-functions/default/.next/server/app/gallery/page.js": {
+          "bytesInOutput": 16086
+        },
+        ".open-next/server-functions/default/.next/server/app/privacy/page.js": {
+          "bytesInOutput": 16075
+        },
+        ".open-next/server-functions/default/.next/server/app/founder/page.js": {
+          "bytesInOutput": 16091
         },
         ".open-next/server-functions/default/node_modules/react/cjs/react-jsx-runtime.production.js": {
           "bytesInOutput": 740
@@ -8872,22 +8872,22 @@
           "bytesInOutput": 156
         },
         ".open-next/server-functions/default/node_modules/next/dist/compiled/next-server/pages.runtime.prod.js": {
-          "bytesInOutput": 143435
+          "bytesInOutput": 143438
         },
         ".open-next/server-functions/default/.next/server/pages/_document.js": {
           "bytesInOutput": 492
         },
-        ".open-next/server-functions/default/.next/server/app/terms/page.js": {
-          "bytesInOutput": 16013
-        },
         ".open-next/server-functions/default/.next/server/app/blogs/page.js": {
-          "bytesInOutput": 16180
+          "bytesInOutput": 16194
         },
         ".open-next/server-functions/default/.next/server/app/about/page.js": {
-          "bytesInOutput": 16241
+          "bytesInOutput": 16257
+        },
+        ".open-next/server-functions/default/.next/server/app/terms/page.js": {
+          "bytesInOutput": 16027
         },
         ".open-next/server-functions/default/.next/server/app/book/page.js": {
-          "bytesInOutput": 27265
+          "bytesInOutput": 29756
         },
         ".open-next/server-functions/default/.next/server/pages/_error.js": {
           "bytesInOutput": 86396
@@ -8896,10 +8896,10 @@
           "bytesInOutput": 3581
         },
         ".open-next/server-functions/default/.next/server/app/page.js": {
-          "bytesInOutput": 43996
+          "bytesInOutput": 45491
         },
         ".open-next/server-functions/default/node_modules/next/dist/server/require.js": {
-          "bytesInOutput": 34847
+          "bytesInOutput": 34349
         },
         ".open-next/server-functions/default/node_modules/next/dist/lib/wait.js": {
           "bytesInOutput": 341
@@ -8986,7 +8986,7 @@
           "bytesInOutput": 477
         },
         ".open-next/server-functions/default/node_modules/next/dist/server/lib/module-loader/node-module-loader.js": {
-          "bytesInOutput": 616
+          "bytesInOutput": 619
         },
         ".open-next/server-functions/default/node_modules/next/dist/server/lib/router-utils/router-server-context.js": {
           "bytesInOutput": 599
@@ -9004,16 +9004,16 @@
           "bytesInOutput": 1216
         },
         ".open-next/server-functions/default/node_modules/next/dist/server/next-server.js": {
-          "bytesInOutput": 28176
+          "bytesInOutput": 28227
         },
         ".open-next/server-functions/default/open-next.config.mjs": {
           "bytesInOutput": 5074
         },
         ".open-next/server-functions/default/index.mjs": {
-          "bytesInOutput": 64814
+          "bytesInOutput": 64818
         }
       },
-      "bytes": 4690316
+      "bytes": 4702063
     }
   }
 }
