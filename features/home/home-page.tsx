@@ -39,6 +39,24 @@ export function HomePage() {
     pointerY.set(0);
   };
 
+  const tiltBookCover = (event: React.PointerEvent<HTMLDivElement>) => {
+    if (event.pointerType === "touch" || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    const bounds = event.currentTarget.getBoundingClientRect();
+    const x = (event.clientX - bounds.left) / bounds.width;
+    const y = (event.clientY - bounds.top) / bounds.height;
+    event.currentTarget.style.setProperty("--book-rotate-x", `${(0.5 - y) * 12}deg`);
+    event.currentTarget.style.setProperty("--book-rotate-y", `${(x - 0.5) * 16}deg`);
+    event.currentTarget.style.setProperty("--book-light-x", `${x * 100}%`);
+    event.currentTarget.style.setProperty("--book-light-y", `${y * 100}%`);
+  };
+
+  const resetBookCover = (event: React.PointerEvent<HTMLDivElement>) => {
+    event.currentTarget.style.removeProperty("--book-rotate-x");
+    event.currentTarget.style.removeProperty("--book-rotate-y");
+    event.currentTarget.style.removeProperty("--book-light-x");
+    event.currentTarget.style.removeProperty("--book-light-y");
+  };
+
   return (
     <main id="top" className={locale === "mr" ? "lang-marathi" : ""}>
       <motion.div className="scroll-progress" style={{ scaleX: scrollYProgress }} />
@@ -105,16 +123,27 @@ export function HomePage() {
       </section>
 
       <section className="book-section section">
-        <div className="book-grid container">
-          <Reveal className="book-stage">
-            <div className="book-shadow" />
-            <div className="book-object">
-              <div className="book-spine">पैशाचे शहाणपण · योगेश कदम</div>
-              <div className="book-cover book-cover-real"><Image src="/media/paishache-shahanpan-book-cover.jpg" alt="पैशाचे शहाणपण book cover" fill sizes="(max-width: 780px) 210px, 290px" priority /></div>
+        <div className="new-book-hero container">
+          <Reveal className="new-book-art-reveal">
+            <div className="new-book-art" onPointerMove={tiltBookCover} onPointerLeave={resetBookCover}>
+              <Image src="/media/paishachya-palikade-book-cover.png" alt="पैशाच्या पलीकडे book cover" fill sizes="(max-width: 780px) 68vw, 330px" priority />
             </div>
-            <div className="book-note"><BookOpen size={18} /><span>{t.writtenMarathi}<br /><strong>{t.everyFamily}</strong></span></div>
           </Reveal>
-          <Reveal className="book-copy" delay={.12}><span className="kicker light">{t.bookKicker}</span><h2>{t.bookTitle}</h2><h3>{t.bookSub}</h3><p>{t.bookBody}</p><ul>{t.bookPoints.map(point => <li key={point}><Check />{point}</li>)}</ul><Button asChild><Link href="/book#buy" data-faro-user-action-name="home.book.buy">Buy the book<ArrowRight size={17} /></Link></Button><p className="english-book-note">Also available in English: <em>Money Wisdom.</em> <Link href="/book#english-title">Explore the English edition</Link></p></Reveal>
+          <Reveal className="new-book-copy" delay={.12}>
+            <span className="kicker light">{t.newBookHeroKicker}</span>
+            <h2 lang="mr">पैशाच्या पलीकडे</h2>
+            <h3>{t.newBookHeroTagline}</h3>
+            <p>{t.newBookHeroDescription}</p>
+            <p className="new-book-author">{t.newBookHeroByline}</p>
+            <div className="new-book-actions">
+              <Button asChild><Link href="/book#beyond-money" data-faro-user-action-name="home.book.beyond-money.discover">{t.newBookHeroAction}<ArrowRight size={17} /></Link></Button>
+            </div>
+          </Reveal>
+        </div>
+        <div className="legacy-book-highlight container">
+          <Image src="/media/paishache-shahanpan-book-cover.jpg" alt="Cover of पैशाचे शहाणपण" width={96} height={136} sizes="96px" />
+          <div><span className="kicker light">Also by Yogesh Kadam</span><h2 lang="mr">पैशाचे शहाणपण</h2><p>{t.bookBody}</p><p className="legacy-book-english-note">{locale === "mr" ? "इंग्रजीमध्येही उपलब्ध: Money Wisdom." : "Also available in English: Money Wisdom."} <Link href="/book#english-title" data-faro-user-action-name="home.book.english-edition">{locale === "mr" ? "इंग्रजी आवृत्ती पहा" : "Explore the English edition"}</Link></p></div>
+          <Button asChild variant="secondary"><Link className="legacy-book-action" href="/book#marathi-title" data-faro-user-action-name="home.book.marathi.discover">Explore the Book<ArrowRight size={16} /></Link></Button>
         </div>
       </section>
 
@@ -144,7 +173,7 @@ export function HomePage() {
       </section>
 
       <section className="contact-band">
-        <Reveal className="contact-band-inner container"><div><span className="kicker light">{t.clarity}</span><h2>{t.contactTitle}</h2><p>{t.contactBody}</p></div><div><Button asChild><Link href="/contact" data-faro-user-action-name="home.contact.cta">{t.contact}<ArrowRight size={17} /></Link></Button><Button asChild variant="ghost"><a href={`https://wa.me/${site.whatsapp}`} target="_blank" data-faro-user-action-name="home.contact.whatsapp">{t.whatsapp}</a></Button></div></Reveal>
+        <Reveal className="contact-band-inner container"><div><span className="kicker light">{t.clarity}</span><h2>{t.contactTitle}</h2><p>{t.contactBody}</p></div><div><Button asChild><Link href="/contact" data-faro-user-action-name="home.contact.cta">{t.contact}<ArrowRight size={17} /></Link></Button><Button asChild variant="ghost"><a href={`https://wa.me/${site.whatsapp}`} target="_blank" rel="noopener noreferrer" data-faro-user-action-name="home.contact.whatsapp">{t.whatsapp}</a></Button></div></Reveal>
       </section>
     </main>
   );

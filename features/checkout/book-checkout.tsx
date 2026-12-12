@@ -7,7 +7,7 @@ import { useLanguage } from "@/components/providers";
 import { translations } from "@/i18n/translations";
 
 type CheckoutForm = {
-  bookEdition: "mr" | "en";
+  bookEdition: "mr" | "en" | "beyond";
   name: string;
   email: string;
   phone: string;
@@ -42,20 +42,21 @@ function validateForm(form: CheckoutForm, messages: { name: string; email: strin
 }
 
 function buildWhatsAppMessage(form: CheckoutForm, locale: "en" | "mr") {
-  const bookTitle = locale === "mr"
-    ? form.bookEdition === "mr" ? "पैशाचे शहाणपण (मराठी आवृत्ती)" : "Money Wisdom (इंग्रजी आवृत्ती)"
+  const existingBookTitle = locale === "mr"
+    ? form.bookEdition === "mr" ? "à¤ªà¥ˆà¤¶à¤¾à¤šà¥‡ à¤¶à¤¹à¤¾à¤£à¤ªà¤£ (à¤®à¤°à¤¾à¤ à¥€ à¤†à¤µà¥ƒà¤¤à¥à¤¤à¥€)" : "Money Wisdom (à¤‡à¤‚à¤—à¥à¤°à¤œà¥€ à¤†à¤µà¥ƒà¤¤à¥à¤¤à¥€)"
     : form.bookEdition === "mr" ? "Paishache Shahanpan (Marathi edition)" : "Money Wisdom (English edition)";
+  const bookTitle = form.bookEdition === "beyond" ? (locale === "mr" ? "पैशाच्या पलीकडे (मराठी)" : "Paishachya Palikade (Marathi edition)") : existingBookTitle;
   if (locale === "mr") {
     return [
-      `नमस्कार Finopia, मला ${bookTitle} पुस्तकाची ऑर्डर करायची आहे.`,
-      `नाव: ${form.name.trim()}`,
-      `ईमेल: ${form.email.trim()}`,
-      `मोबाईल: ${form.phone.trim()}`,
-      `पत्ता: ${form.addressLine1.trim()}`,
-      `शहर: ${form.city.trim()}`,
-      `राज्य: ${form.state.trim()}`,
-      `पिन कोड: ${form.postalCode.trim()}`,
-      "कृपया ऑर्डर करण्यासाठी मदत करा.",
+      `à¤¨à¤®à¤¸à¥à¤•à¤¾à¤° Finopia, à¤®à¤²à¤¾ ${bookTitle} à¤ªà¥à¤¸à¥à¤¤à¤•à¤¾à¤šà¥€ à¤‘à¤°à¥à¤¡à¤° à¤•à¤°à¤¾à¤¯à¤šà¥€ à¤†à¤¹à¥‡.`,
+      `à¤¨à¤¾à¤µ: ${form.name.trim()}`,
+      `à¤ˆà¤®à¥‡à¤²: ${form.email.trim()}`,
+      `à¤®à¥‹à¤¬à¤¾à¤ˆà¤²: ${form.phone.trim()}`,
+      `à¤ªà¤¤à¥à¤¤à¤¾: ${form.addressLine1.trim()}`,
+      `à¤¶à¤¹à¤°: ${form.city.trim()}`,
+      `à¤°à¤¾à¤œà¥à¤¯: ${form.state.trim()}`,
+      `à¤ªà¤¿à¤¨ à¤•à¥‹à¤¡: ${form.postalCode.trim()}`,
+      "à¤•à¥ƒà¤ªà¤¯à¤¾ à¤‘à¤°à¥à¤¡à¤° à¤•à¤°à¤£à¥à¤¯à¤¾à¤¸à¤¾à¤ à¥€ à¤®à¤¦à¤¤ à¤•à¤°à¤¾.",
     ].join("\n");
   }
   const lines = [
@@ -123,7 +124,7 @@ export function BookCheckout({ anchorId = "buy" }: { anchorId?: string }) {
         setStatus("submitted");
       }}>
         <div className="checkout-grid">
-        <label>{copy.editionLabel}<select value={form.bookEdition} onChange={(event) => updateField("bookEdition", event.target.value as CheckoutForm["bookEdition"])}><option value="mr">{copy.marathiOption}</option><option value="en">{copy.englishOption}</option></select></label>
+        <label>{copy.editionLabel}<select value={form.bookEdition} onChange={(event) => updateField("bookEdition", event.target.value as CheckoutForm["bookEdition"])}><option value="mr">{copy.marathiOption}</option><option value="en">{copy.englishOption}</option><option value="beyond">{copy.beyondMoneyOption}</option></select></label>
         <label>{copy.fullName}<input value={form.name} onChange={(event) => updateField("name", event.target.value)} autoComplete="name" /></label>
         <label>{copy.email}<input value={form.email} onChange={(event) => updateField("email", event.target.value)} type="email" autoComplete="email" /></label>
         <label>{copy.mobile}<input value={form.phone} onChange={(event) => updateField("phone", event.target.value)} inputMode="numeric" autoComplete="tel" /></label>

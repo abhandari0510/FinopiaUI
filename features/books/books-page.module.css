@@ -157,6 +157,18 @@
   object-fit: contain;
 }
 
+.bookCover::after {
+  position: absolute;
+  z-index: 1;
+  inset: -24% -50%;
+  background: linear-gradient(112deg, transparent 42%, rgba(255, 255, 255, .28) 50%, transparent 58%);
+  content: "";
+  opacity: 0;
+  pointer-events: none;
+  transform: translateX(-70%) rotate(10deg);
+  transition: opacity .2s ease, transform .7s cubic-bezier(.2,.7,.2,1);
+}
+
 .artworkCaption {
   min-height: 28px;
   margin-top: 11px;
@@ -170,6 +182,7 @@
 }
 
 .bookCard:nth-child(2) .bookCover { transform: perspective(1100px) rotateY(2deg); }
+.bookCard:nth-child(3) { grid-column: 1 / -1; width: calc(50% - 14px); justify-self: center; }
 
 @media (hover: hover) and (prefers-reduced-motion: no-preference) {
   .bookCard:hover {
@@ -179,6 +192,7 @@
   }
   .bookCard:hover .bookCover { transform: perspective(1100px) rotateY(0) translateY(-3px) scale(1.015); }
   .bookCard:nth-child(2):hover .bookCover { transform: perspective(1100px) rotateY(0) translateY(-3px) scale(1.015); }
+  .bookCard:hover .bookCover::after { opacity: 1; transform: translateX(70%) rotate(10deg); }
 }
 
 .bookCopy {
@@ -299,6 +313,7 @@
   .container { width: min(100% - 40px, 900px); }
   .bookGrid { grid-template-columns: 1fr; max-width: 760px; gap: 18px; }
   .bookCard { grid-template-columns: 210px minmax(0, 1fr); gap: 28px; padding: 24px; }
+  .bookCard:nth-child(3) { grid-column: auto; width: 100%; }
   .bookCopy h2, .bookCopy h2[lang="mr"] { font-size: clamp(30px, 5vw, 42px); }
   .description { font-size: 14px; }
 }
@@ -330,4 +345,5 @@
 @media (prefers-reduced-motion: reduce) {
   .page { scroll-behavior: auto; }
   .bookCard, .bookCover { transition: none; transform: none; }
+  .bookCover::after { transition: none; }
 }

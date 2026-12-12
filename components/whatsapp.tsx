@@ -10,7 +10,7 @@ export function WhatsApp() {
       className="whatsapp"
       href={WHATSAPP_CHAT_URL}
       target="_blank"
-      rel="noreferrer"
+      rel="noopener noreferrer"
       aria-label={locale === "mr" ? "फिनोपिया सर्व्हिसेसशी व्हॉट्सॲपवर संवाद साधा" : "Chat with Finopia Services on WhatsApp"}
       data-faro-user-action-name="floating.whatsapp"
     >
